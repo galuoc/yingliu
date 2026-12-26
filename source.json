@@ -1,0 +1,41 @@
+{
+  "name": "映流",
+  "identifier": "io.github.galuoc.yingliu",
+  "sourceURL": "https://galuoc.github.io/yingliu/source.json",
+  "website": "https://galuoc.github.io/yingliu/",
+  "iconURL": "https://galuoc.github.io/yingliu/icon.png",
+  "tintColor": "#00765C",
+  "apps": [
+    {
+      "name": "映流",
+      "bundleIdentifier": "live.yingliu.ios",
+      "developerName": "映流",
+      "iconURL": "https://galuoc.github.io/yingliu/icon.png",
+      "tintColor": "#00765C",
+      "subtitle": "手机录屏推流",
+      "localizedDescription": "使用主播账号登录，录制屏幕并推流到绑定频道。支持公网及内网。安装时请保留录屏扩展。",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-26",
+          "minOSVersion": "16.0",
+          "size": 206467,
+          "downloadURL": "https://galuoc.github.io/yingliu/YingLiu-1.1.ipa",
+          "sha256": "09d25f6fea3329d825a346276f4fc608053282727a519a0b980cef365fc4a462",
+          "localizedDescription": "新增公网推流，支持蜂窝网络和 Wi-Fi。内网用户可在登录页切换服务器。"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "连接内网直播主机以验证账号和绑定频道。",
+          "NSMicrophoneUsageDescription": "选择麦克风时，将你的声音发送至绑定的直播频道。"
+        }
+      }
+    }
+  ],
+  "news": []
+}

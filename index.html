@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f7f6">
+  <meta name="description" content="映流 iPhone 测试版，支持公网和内网，通过 AltStore Classic 安装，使用主播账号登录并共享屏幕。">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="映流 · iPhone 测试版下载">
+  <meta property="og:description" content="iOS 16 及以上 · 公网与内网录屏推流 · 附安装步骤">
+  <meta property="og:image" content="https://galuoc.github.io/yingliu/icon.png">
+  <meta property="og:url" content="https://galuoc.github.io/yingliu/">
+  <title>映流 · iPhone 版下载</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="defs">
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v7a2 2 0 0 0 2 2"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M6 10H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-1"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+</svg>
+<header class="container">
+  <div class="brand"><img src="icon.png" width="42" height="42" alt="">映流<span>下载中心</span></div>
+  <button class="share" id="share-button"><svg><use href="#share"/></svg>分享页面</button>
+</header>
+<main class="container">
+  <section class="hero" aria-labelledby="product">
+    <img class="art" src="broadcast.svg" alt="">
+    <div class="intro">
+      <div class="meta"><span class="tag">公开测试版</span>v1.1<i></i>iOS 16.0 及以上</div>
+      <h1 id="product">映流 <span>iPhone 版</span></h1>
+      <p>登录主播账号，即可录屏推流。支持公网和内网。</p>
+      <div class="actions">
+        <a class="action primary" id="add-source" href="altstore://source?url=https%3A%2F%2Fgaluoc.github.io%2Fyingliu%2Fsource.json">
+          <svg viewBox="0 0 24 24" stroke-width="2.6"><path d="m12 2 10 10-10 10L2 12Z"/><path d="m12 8 4 4-4 4-4-4Z" fill="currentColor" stroke="none"/></svg>添加到 AltStore</a>
+        <a class="action secondary" href="YingLiu-1.1.ipa" download><svg><use href="#download"/></svg>下载 IPA</a>
+      </div>
+      <div class="note">IPA · 202 KB · 需要电脑辅助签名安装</div>
+      <div id="in-app" hidden>请从右上角菜单选择「在 Safari 中打开」，再添加应用源。</div>
+    </div>
+  </section>
+  <div class="lower">
+    <section class="guide panel" id="guide">
+      <h2>安装步骤</h2>
+      <ol>
+        <li><h3>在 iPhone 上安装 AltStore Classic</h3>
+          <p>用数据线连接电脑并信任设备，通过 AltServer 安装。<a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows" target="_blank" rel="noopener">Windows 教程<svg><use href="#external"/></svg></a> <a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos" target="_blank" rel="noopener">Mac 教程<svg><use href="#external"/></svg></a></p></li>
+        <li><h3>添加映流应用源</h3>
+          <p>在 Safari 点「添加到 AltStore」。若未跳转，在 Browse → Sources 中手动添加。</p>
+          <button class="text-button" data-copy="https://galuoc.github.io/yingliu/source.json"><svg><use href="#copy"/></svg>复制应用源地址</button></li>
+        <li><h3>安装映流，保留录屏扩展</h3>
+          <p>保留扩展并开启开发者模式。外地测试选「公网」，使用云端主播账号登录。</p></li>
+      </ol>
+    </section>
+    <aside class="panel scan" aria-label="扫码打开下载页">
+      <h2>手机扫码下载</h2>
+      <a href="qr.png" aria-label="查看下载页二维码"><img src="qr.png" alt="映流下载页二维码" width="166" height="166"></a>
+      <button class="text-button" data-copy="https://galuoc.github.io/yingliu/"><svg><use href="#copy"/></svg>复制页面链接</button>
+    </aside>
+  </div>
+  <section class="faq panel">
+    <h2>常见问题</h2>
+    <details><summary>下载 IPA 后，为什么不能直接打开？</summary>
+      <p>IPA 需要签名。已安装 AltStore Classic 时，可在 My Apps 点「+」选择下载的 IPA，保留 Broadcast 录屏扩展。使用免费 Apple 账号时，请在 7 天内通过 AltServer 刷新签名。</p>
+      <p>文件 SHA-256</p><code>09d25f6fea3329d825a346276f4fc608053282727a519a0b980cef365fc4a462</code>
+    </details>
+    <details><summary>怎么选择公网或内网？</summary>
+      <p>用手机流量或其他 Wi-Fi 时，选「公网」并使用云端主播账号。只有连接到直播主机所在的局域网时才选「内网」。两套账号互相独立，退出登录后可以切换。</p>
+    </details>
+    <details><summary>已经登录，录屏时仍提示登录怎么办？</summary>
+      <p>免费重签可能无法保留主应用与录屏扩展的共享钥匙串权限。请确认安装时保留了扩展，且两者使用相同的签名团队和钥匙串访问组。缺少此权限时可能无法开播。</p>
+    </details>
+  </section>
+</main>
+<footer>映流 · iPhone 测试版</footer>
+<dialog id="sharing" aria-labelledby="share-title">
+  <button class="close" aria-label="关闭">×</button>
+  <h2 id="share-title">分享下载页</h2>
+  <img src="qr.png" width="212" height="212" alt="映流下载页二维码">
+  <a class="text-button" href="qr.png" download="映流下载二维码.png"><svg><use href="#download"/></svg>保存二维码</a>
+  <button class="action primary" data-copy="https://galuoc.github.io/yingliu/"><svg><use href="#copy"/></svg>复制页面链接</button>
+</dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
